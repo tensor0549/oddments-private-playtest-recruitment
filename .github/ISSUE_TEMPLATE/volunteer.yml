@@ -1,0 +1,15 @@
+name: Volunteer interest
+description: Express interest without posting personal details
+title: "Interested in private Windows preflight"
+labels: ["volunteer-interest"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not post your name, email, age, hardware details, or other personal information. Eligibility and consent occur privately before any build access."
+  - type: checkboxes
+    id: acknowledge
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I am interested and understand this is voluntary and unpaid. (This is not yet research consent.)
+          required: true
